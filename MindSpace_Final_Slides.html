@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>MindSpace — Final Presentation</title>
+<style>
+  @page { size: 13.333in 7.5in; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #ded6cb;
+    color: #2C1E16;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .slide {
+    width: 13.333in;
+    height: 7.5in;
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+    background: #FBF8F3;
+    padding: 0.30in 0.60in 0.34in 0.60in;
+    display: flex;
+    flex-direction: column;
+  }
+  .slide:last-child { page-break-after: auto; }
+  .topbar {
+    position: absolute; top: 0; left: 0; right: 0; height: 0.07in;
+    background: #2C1E16;
+  }
+  .topbar::after {
+    content: ""; position: absolute; top: 0; right: 0; width: 23.5%; height: 0.07in;
+    background: #C46243;
+  }
+  .pw-badge {
+    position: absolute; top: 0.18in; right: 0.55in;
+    height: 0.58in; padding: 0.05in 0.10in 0.05in 0.16in;
+    background: #FFFFFF; border: 1px solid #E2D6C8; border-radius: 10px;
+    display: flex; align-items: center; gap: 0.12in; z-index: 10;
+  }
+  .pw-text { text-align: right; line-height: 1.15; }
+  .pw-inst { font-size: 10.5pt; font-weight: 700; color: #2C1E16; white-space: nowrap; }
+  .pw-city { font-size: 9pt; font-weight: 700; color: #C46243; }
+  .pw-img { width: 0.46in; height: 0.46in; object-fit: contain; display: block; flex-shrink: 0; }
+
+  .kicker {
+    display: inline-block; align-self: flex-start;
+    padding: 0.05in 0.16in; border-radius: 999px;
+    background: #F7EAE4; border: 1px solid #DFB8A9; color: #9E482D;
+    font-size: 9pt; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+    margin-bottom: 0.28in;
+  }
+  .slide-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 21pt; font-weight: 700; color: #2C1E16; margin-bottom: 0.10in;
+  }
+  .divider { height: 1.5px; background: #E2D6C8; margin-bottom: 0.20in; }
+  .content { flex: 1; display: flex; flex-direction: column; }
+  .ftr {
+    border-top: 1px solid #E2D6C8; padding-top: 0.07in; margin-top: auto;
+    display: flex; justify-content: space-between; font-size: 9pt; color: #7A6659;
+  }
+  .ftr strong { color: #C46243; }
+
+  .card { background: #FFFFFF; border: 1px solid #E2D6C8; border-radius: 14px; padding: 0.18in 0.22in; }
+  .card-linen { background: #F4EDE3; border: 1px solid #DFB8A9; border-radius: 14px; padding: 0.18in 0.22in; }
+  .card-terra { background: #F7EAE4; border: 1px solid #DFB8A9; border-radius: 14px; padding: 0.18in 0.22in; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.24in; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.24in; }
+  .soft { color: #5D4A3E; }
+  .terra { color: #C46243; }
+  .terra-dark { color: #9E482D; }
+  h3 { font-size: 16pt; font-weight: 700; margin-bottom: 0.10in; }
+  .b-list { list-style: none; font-size: 12pt; line-height: 1.55; color: #5D4A3E; }
+  .b-list li { margin-bottom: 0.06in; }
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1 -->
+<section class="slide" style="padding:0.34in 0.60in 0.40in 0.72in; border-left: 0.12in solid #C46243;">
+  <div class="topbar"></div>
+  
+    <div class="pw-badge">
+      <div class="pw-text">
+        <div class="pw-inst">PW Institute of Innovation</div>
+        <div class="pw-city">Pune</div>
+      </div>
+      <img src="pw_logo.jpg" alt="PW Institute of Innovation Logo" class="pw-img" />
+    </div>
+    
+  <div style="display:flex; gap:0.45in; flex:1; align-items:stretch;">
+    <div style="width:60%; display:flex; flex-direction:column;">
+      <div style="display:inline-block; align-self:flex-start; background:#F4EDE3; border:1px solid #E2D6C8; border-radius:999px; padding:0.06in 0.18in; font-size:9.5pt; font-weight:700; color:#5D4A3E; letter-spacing:0.04em; margin-bottom:0.42in;">
+        NERDS ROOM — IMPACT-DRIVEN HACKATHON &bull; PS 05
+      </div>
+      <div style="font-size:12.5pt; font-weight:700; letter-spacing:0.12em; color:#C46243; margin-bottom:0.08in;">THE QUIET COLLECTIVE</div>
+      <div style="width:1.25in; height:3px; background:#C46243; margin-bottom:0.18in;"></div>
+      <div style="font-family:Georgia, serif; font-size:58pt; font-weight:700; color:#2C1E16; line-height:1.02; margin-bottom:0.16in;">MindSpace</div>
+      <div style="font-family:Georgia, serif; font-size:24pt; font-weight:700; color:#C46243; margin-bottom:0.10in;">Your Quiet Corner on Campus.</div>
+      <div style="font-size:15pt; color:#5D4A3E; margin-bottom:0.40in;">A student community that supports everyday well-being.</div>
+
+      <div style="background:#FFFFFF; border:1px solid #E2D6C8; border-top:4px solid #C46243; border-radius:14px; padding:0.20in 0.24in; margin-top:auto;">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.18in; padding-bottom:0.14in; border-bottom:1px solid #E2D6C8; margin-bottom:0.14in;">
+          <div>
+            <div style="font-size:8.5pt; font-weight:700; color:#C46243; letter-spacing:0.06em; margin-bottom:3px;">PRESENTED BY</div>
+            <div style="font-size:14pt; font-weight:700; color:#2C1E16;">Abhijeet Raj</div>
+          </div>
+          <div>
+            <div style="font-size:8.5pt; font-weight:700; color:#C46243; letter-spacing:0.06em; margin-bottom:3px;">INSTITUTION</div>
+            <div style="font-size:13pt; font-weight:700; color:#2C1E16;">PW Institute of Innovation, Pune</div>
+          </div>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.18in;">
+          <div>
+            <div style="font-size:8.5pt; font-weight:700; color:#7A6659; letter-spacing:0.06em; margin-bottom:3px;">HACKATHON</div>
+            <div style="font-size:11.5pt; font-weight:700; color:#2C1E16;">NERDS ROOM — IMPACT-DRIVEN HACKATHON</div>
+          </div>
+          <div>
+            <div style="font-size:8.5pt; font-weight:700; color:#7A6659; letter-spacing:0.06em; margin-bottom:3px;">PROBLEM STATEMENT</div>
+            <div style="font-size:11.5pt; font-weight:700; color:#2C1E16;">PS 05 — Students &middot; Emotional Well-Being</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="width:40%; margin-top:0.75in; background:#F4EDE3; border:1px solid #E2D6C8; border-radius:18px; padding:0.30in; display:flex; flex-direction:column; align-items:center; justify-content:space-between;">
+      <div style="width:3.4in; height:3.4in; border-radius:50%; background:#FFFFFF; border:1.5px solid #E2D6C8; display:flex; align-items:center; justify-content:center;">
+        <div style="width:2.55in; height:2.55in; border-radius:50%; background:#F7EAE4; border:2px solid #C46243; display:flex; align-items:center; justify-content:center;">
+          <div style="width:1.68in; height:1.68in; border-radius:50%; background:#2C1E16; border:2px solid #C46243; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;">
+            <span style="font-family:Georgia, serif; font-size:17pt; font-weight:700; color:#FBF8F3;">Quiet</span>
+            <span style="font-family:Georgia, serif; font-size:17pt; font-weight:700; color:#F7EAE4;">Corner</span>
+          </div>
+        </div>
+      </div>
+      <div class="grid-3" style="gap:0.12in; width:100%;">
+        <div class="card" style="text-align:center; padding:0.12in 0.06in;"><b style="display:block; font-size:11.5pt;">Connect</b><span class="terra" style="font-size:10.5pt;">Openly</span></div>
+        <div class="card" style="text-align:center; padding:0.12in 0.06in; border-color:#DFB8A9;"><b style="display:block; font-size:11.5pt;">Express</b><span class="terra" style="font-size:10.5pt;">Safely</span></div>
+        <div class="card" style="text-align:center; padding:0.12in 0.06in;"><b style="display:block; font-size:11.5pt;">Grow</b><span class="terra" style="font-size:10.5pt;">Gently</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 2 -->
+<section class="slide">
+  
+        <div class="topbar"></div>
+        
+    <div class="pw-badge">
+      <div class="pw-text">
+        <div class="pw-inst">PW Institute of Innovation</div>
+        <div class="pw-city">Pune</div>
+      </div>
+      <img src="pw_logo.jpg" alt="PW Institute of Innovation Logo" class="pw-img" />
+    </div>
+    
+        <div class="kicker">Problem Understanding • 20% Weight</div>
+        <h1 class="slide-title">Why Student Well-Being Needs an Everyday Campus Space</h1>
+        <div class="divider"></div>
+        
+  <div class="content">
+    <div class="grid-2" style="flex:1;">
+      <div class="card">
+        <h3>What College Students Actually Face</h3>
+        <ul class="b-list">
+          <li>&bull;&nbsp; Loneliness in huge lecture halls &amp; new hostels</li>
+          <li>&bull;&nbsp; Imposter syndrome: &lsquo;Everyone knows coding except me&rsquo;</li>
+          <li>&bull;&nbsp; Financial, family &amp; career uncertainty</li>
+          <li>&bull;&nbsp; Introverts &amp; shy students fear judgment if they speak up</li>
+          <li>&bull;&nbsp; Hesitation to visit campus counsellors until a crisis hits</li>
+        </ul>
+      </div>
+      <div class="card-terra">
+        <h3 class="terra-dark">Why Current Apps Fail Students</h3>
+        <ul class="b-list" style="color:#2C1E16;">
+          <li>&bull;&nbsp; Crisis-only tools: students open them only when breaking down</li>
+          <li>&bull;&nbsp; Passive mood logs: ask &lsquo;how are you?&rsquo; and leave you alone</li>
+          <li>&bull;&nbsp; Public social media adds comparison, likes &amp; toxic comments</li>
+          <li>&bull;&nbsp; Addictive streaks create guilt when you miss a day</li>
+          <li>&bull;&nbsp; Anonymous boards without moderation quickly become hurtful</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card-linen" style="border-color:#C46243; margin-top:0.20in; padding:0.16in 0.22in;">
+      <strong style="font-size:12.5pt;">Core Insight: Students need a low-pressure digital space they return to in ordinary weeks—where feeling heard leads directly to safe peers, practical calm, or human support.</strong>
+    </div>
+  </div>
+  
+        <div class="ftr">
+          <span>THE QUIET COLLECTIVE &bull; MindSpace — Your Quiet Corner on Campus. &bull; NERDS ROOM PS 05</span>
+          <strong>2 / 10</strong>
+        </div>
+        
+</section>
+
+<!-- SLIDE 3 -->
+<section class="slide">
+  
+        <div class="topbar"></div>
+        
+    <div class="pw-badge">
+      <div class="pw-text">
+        <div class="pw-inst">PW Institute of Innovation</div>
+        <div class="pw-city">Pune</div>
+      </div>
+      <img src="pw_logo.jpg" alt="PW Institute of Innovation Logo" class="pw-img" />
+    </div>
+    
+        <div class="kicker">Our Solution</div>
+        <h1 class="slide-title">MindSpace: 5 Connected Pillars Built Around Real Student Needs</h1>
+        <div class="divider"></div>
+        
+  <div class="content" style="gap:0.22in;">
+    <div class="grid-3" style="flex:1;">
+      <div class="card-terra" style="border-color:#C46243;"><h3>1. Mood Pop-Up &rarr; Action</h3><p class="soft" style="font-size:12.5pt; line-height:1.45;">Opens with an optional check-in and adapts the Home page with personalized next steps right away.</p></div>
+      <div class="card"><h3>2. Campus Connect</h3><p class="soft" style="font-size:12.5pt; line-height:1.45;">Topic-based student circles (1st-Year Adjustment, Hostel Life, Hobbies, Study Balance) &amp; campus meetups.</p></div>
+      <div class="card-linen" style="border-color:#7A6659;"><h3>3. Anonymous Lounge</h3><p class="soft" style="font-size:12.5pt; line-height:1.45;">Zero name, zero profile, rotating alias—built for introverts to unburden safely under an AI Kindness Shield.</p></div>
+    </div>
+    <div class="grid-2" style="flex:1;">
+      <div class="card"><h3>4. Introvert Micro-Buddies</h3><p class="soft" style="font-size:12.5pt; line-height:1.45;">Match for quiet library study, 15-min walks, or beginner coding—plus no-streak weekly campus challenges.</p></div>
+      <div class="card-terra"><h3>5. Private AI &amp; Counsellors</h3><p class="soft" style="font-size:12.5pt; line-height:1.45;">Private reflection companion, personal growth timeline, Quick Hide privacy button, &amp; 1-click counsellor/helpline access.</p></div>
+    </div>
+  </div>
+  
+        <div class="ftr">
+          <span>THE QUIET COLLECTIVE &bull; MindSpace — Your Quiet Corner on Campus. &bull; NERDS ROOM PS 05</span>
+          <strong>3 / 10</strong>
+        </div>
+        
+</section>
+
+<!-- SLIDE 4 -->
+<section class="slide">
+  
+        <div class="topbar"></div>
+        
+    <div class="pw-badge">
+      <div class="pw-text">
+        <div class="pw-inst">PW Institute of Innovation</div>
+        <div class="pw-city">Pune</div>
+      </div>
+      <img src="pw_logo.jpg" alt="PW Institute of Innovation Logo" class="pw-img" />
+    </div>
+    
+        <div class="kicker">Innovation &amp; Usability • 15% Weight</div>
+        <h1 class="slide-title">From Passive Mood Logging to Instant Personalized Recommendations</h1>
+        <div class="divider"></div>
+        
+  <div class="content" style="gap:0.20in;">
+    <div class="grid-3">
+      <div class="card" style="background:#2C1E16; color:#FBF8F3; border-color:#2C1E16;">
+        <div style="font-size:11pt; font-weight:700; color:#F7EAE4; margin-bottom:4px;">STEP 1: Welcome Pop-Up</div>
+        <div style="font-size:14.5pt; font-weight:700; margin-bottom:4px;">&lsquo;How are you feeling today?&rsquo;</div>
+        <div style="font-size:11pt; color:#EAE0D2;">5 gentle options + Skip button</div>
+      </div>
+      <div class="card" style="border-color:#C46243;">
+        <div class="terra" style="font-size:11pt; font-weight:700; margin-bottom:4px;">STEP 2: Mood-to-Action Engine</div>
+        <div style="font-size:14pt; font-weight:700; margin-bottom:4px;">Understands current energy &amp; need</div>
+        <div class="soft" style="font-size:11pt;">Never scores, diagnoses, or forces sharing</div>
+      </div>
+      <div class="card-terra" style="border-color:#C46243;">
+        <div class="terra-dark" style="font-size:11pt; font-weight:700; margin-bottom:4px;">STEP 3: Smart Home Page</div>
+        <div style="font-size:14pt; font-weight:700; margin-bottom:4px;">Tailored cards appear instantly</div>
+        <div class="soft" style="font-size:11pt;">1-click path into the right MindSpace room</div>
+      </div>
+    </div>
+    <div class="grid-2" style="flex:1;">
+      <div class="card"><h4 class="terra" style="font-size:13.5pt; margin-bottom:6px;">If Student Picks: Lonely / Left Out</h4><p class="soft" style="font-size:11.5pt; line-height:1.45;">&rarr; Suggests Quiet Study / Chai Buddy + First-Year Adjustment Circle + Casual Campus Meetup.</p></div>
+      <div class="card"><h4 class="terra-dark" style="font-size:13.5pt; margin-bottom:6px;">If Student Picks: Overwhelmed / Stressed</h4><p class="soft" style="font-size:11.5pt; line-height:1.45;">&rarr; Suggests Anonymous Lounge to vent safely + 2-Min Thought Sorter + Counsellor booking.</p></div>
+      <div class="card"><h4 style="font-size:13.5pt; margin-bottom:6px;">If Student Picks: Anxious About Studies</h4><p class="soft" style="font-size:11.5pt; line-height:1.45;">&rarr; Suggests breaking 1 coding/exam worry into a 20-min step + Study Balance Circle.</p></div>
+      <div class="card"><h4 class="terra" style="font-size:13.5pt; margin-bottom:6px;">If Student Picks: Calm &amp; Steady (or Tired)</h4><p class="soft" style="font-size:11.5pt; line-height:1.45;">&rarr; Calm: Weekend Hobby Challenge &amp; cheering peers. Tired: Low-energy walk &amp; gentle unwind.</p></div>
+    </div>
+  </div>
+  
+        <div class="ftr">
+          <span>THE QUIET COLLECTIVE &bull; MindSpace — Your Quiet Corner on Campus. &bull; NERDS ROOM PS 05</span>
+          <strong>4 / 10</strong>
+        </div>
+        
+</section>
+
+<!-- SLIDE 5 -->
+<section class="slide">
+  
+        <div class="topbar"></div>
+        
+    <div class="pw-badge">
+      <div class="pw-text">
+        <div class="pw-inst">PW Institute of Innovation</div>
+        <div class="pw-city">Pune</div>
+      </div>
+      <img src="pw_logo.jpg" alt="PW Institute of Innovation Logo" class="pw-img" />
+    </div>
+    
+        <div class="kicker">Belonging + Psychological Safety</div>
+        <h1 class="slide-title">Dual Community Spaces: Open Campus Connect &amp; Zero-Identity Lounge</h1>
+        <div class="divider"></div>
+        
+  <div class="content">
+    <div class="grid-2" style="flex:1;">
+      <div class="card">
+        <h3>Campus Connect (Everyday Community)</h3>
+        <ul class="b-list">
+          <li>&bull;&nbsp; Topic circles: 1st-Year Adjustment, Hostel Life, Hobbies, Studies</li>
+          <li>&bull;&nbsp; Uses chosen nickname or campus profile</li>
+          <li>&bull;&nbsp; Supportive reactions only: &lsquo;Me too&rsquo; &amp; &lsquo;Rooting for you&rsquo;</li>
+          <li>&bull;&nbsp; Share club events like &lsquo;Chai &amp; Sketching at 5 PM&rsquo;</li>
+        </ul>
+      </div>
+      <div class="card-linen" style="border-color:#C46243;">
+        <h3 class="terra-dark">Anonymous Lounge (Safe Space for Introverts)</h3>
+        <ul class="b-list" style="color:#2C1E16;">
+          <li>&bull;&nbsp; Zero name, zero email, zero profile link stored in DB</li>
+          <li>&bull;&nbsp; Every post receives a fresh alias (e.g., &lsquo;Quiet Cloud #34&rsquo;)</li>
+          <li>&bull;&nbsp; Built for shy students who fear peer judgment</li>
+          <li>&bull;&nbsp; Peers send calm &lsquo;I hear you&rsquo; support—no DMs, no stalking</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card-terra" style="border-color:#C46243; margin-top:0.20in; padding:0.16in 0.22in;">
+      <div class="terra-dark" style="font-size:13pt; font-weight:700; margin-bottom:4px;">Always-On Protection Layer (AI Kindness Shield + Distress Safety)</div>
+      <div style="font-size:11pt;">Pre-post moderation blocks bullying/insults before publishing &bull; 1-click Report hides harmful posts &bull; Distress keywords trigger a calm Tele-MANAS (14416) &amp; Campus Counsellor card without diagnosing.</div>
+    </div>
+  </div>
+  
+        <div class="ftr">
+          <span>THE QUIET COLLECTIVE &bull; MindSpace — Your Quiet Corner on Campus. &bull; NERDS ROOM PS 05</span>
+          <strong>5 / 10</strong>
+        </div>
+        
+</section>
+
+<!-- SLIDE 6 -->
+<section class="slide">
+  
+        <div class="topbar"></div>
+        
+    <div class="pw-badge">
+      <div class="pw-text">
+        <div class="pw-inst">PW Institute of Innovation</div>
+        <div class="pw-city">Pune</div>
+      </div>
+      <img src="pw_logo.jpg" alt="PW Institute of Innovation Logo" class="pw-img" />
+    </div>
+    
+        <div class="kicker">Everyday Engagement Without Pressure</div>
+        <h1 class="slide-title">Introvert Micro-Buddies, Private Growth &amp; Hostel-Ready Privacy</h1>
+        <div class="divider"></div>
+        
+  <div class="content">
+    <div class="grid-3" style="flex:1;">
+      <div class="card">
+        <h3 class="terra">Introvert Micro-Buddies</h3>
+        <p class="soft" style="font-size:11.5pt; margin-bottom:10px;">No loud mixers required. Match 1-on-1 for low-pressure activities:</p>
+        <ul class="b-list" style="color:#2C1E16; font-weight:700;">
+          <li>&bull;&nbsp; Quiet Library Study</li>
+          <li>&bull;&nbsp; 15-Minute Evening Walk</li>
+          <li>&bull;&nbsp; Beginner Python / Java Practice</li>
+          <li>&bull;&nbsp; Chai &amp; Music Break</li>
+        </ul>
+        <p class="soft" style="font-size:11pt; margin-top:10px;">Plus no-streak group challenges (e.g., Campus Golden Hour Photo Walk).</p>
+      </div>
+      <div class="card-linen">
+        <h3>Private AI Reflection &amp; Growth</h3>
+        <ul class="b-list">
+          <li>&bull;&nbsp; Private-by-default journal + AI companion</li>
+          <li>&bull;&nbsp; Validates feelings &amp; asks 1 gentle reflective question</li>
+          <li>&bull;&nbsp; Personal Growth Timeline shows your own weekly patterns</li>
+          <li class="terra-dark">&bull;&nbsp; Example: &lsquo;Evening walks helped you feel steadier this week&rsquo;</li>
+          <li><strong style="color:#2C1E16;">&bull;&nbsp; Strictly private—never ranked or shared</strong></li>
+        </ul>
+      </div>
+      <div class="card-terra" style="border-color:#C46243;">
+        <h3>Quick Hide &amp; Verified Support</h3>
+        <ul class="b-list" style="color:#2C1E16;">
+          <li>&bull;&nbsp; Quick Hide Mode: 1 click switches screen to a neutral study sheet if someone walks by in a hostel or lab</li>
+          <li>&bull;&nbsp; Verified Counsellor Booking: pick slot &amp; request confidential session</li>
+          <li>&bull;&nbsp; 24x7 Helplines always 1 click away (Tele-MANAS 14416, Kiran)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  
+        <div class="ftr">
+          <span>THE QUIET COLLECTIVE &bull; MindSpace — Your Quiet Corner on Campus. &bull; NERDS ROOM PS 05</span>
+          <strong>6 / 10</strong>
+        </div>
+        
+</section>
+
+<!-- SLIDE 7 -->
+<section class="slide">
+  
+        <div class="topbar"></div>
+        
+    <div class="pw-badge">
+      <div class="pw-text">
+        <div class="pw-inst">PW Institute of Innovation</div>
+        <div class="pw-city">Pune</div>
+      </div>
+      <img src="pw_logo.jpg" alt="PW Institute of Innovation Logo" class="pw-img" />
+    </div>
+    
+        <div class="kicker">Responsible Design • 10% Weight</div>
+        <h1 class="slide-title">Strict Safeguards: Built for Student Safety, Never Manipulation</h1>
+        <div class="divider"></div>
+        
+  <div class="content">
+    <div class="grid-2" style="flex:1;">
+      <div class="card-terra" style="border-color:#C46243;"><h3>NEVER Diagnose</h3><p class="soft" style="font-size:12.5pt; line-height:1.5;">MindSpace never labels mental-health conditions or replaces doctors. AI only reflects gently and connects students to qualified humans.</p></div>
+      <div class="card"><h3>NEVER Rank or Compare</h3><p class="soft" style="font-size:12.5pt; line-height:1.5;">No public follower counts, no popularity leaderboards, and no emotional scores comparing students.</p></div>
+      <div class="card"><h3>NEVER Use Addictive Hooks</h3><p class="soft" style="font-size:12.5pt; line-height:1.5;">Zero daily streaks, zero guilt notifications, zero screen-time traps. Students return because it genuinely helps.</p></div>
+      <div class="card-linen"><h3>Consent &amp; Data Ownership</h3><p class="soft" style="font-size:12.5pt; line-height:1.5;">Nickname mode by default, zero-identity Anonymous Lounge DB, Quick Hide Mode, plus 1-click Export &amp; Delete All Data.</p></div>
+    </div>
+  </div>
+  
+        <div class="ftr">
+          <span>THE QUIET COLLECTIVE &bull; MindSpace — Your Quiet Corner on Campus. &bull; NERDS ROOM PS 05</span>
+          <strong>7 / 10</strong>
+        </div>
+        
+</section>
+
+<!-- SLIDE 8 -->
+<section class="slide">
+  
+        <div class="topbar"></div>
+        
+    <div class="pw-badge">
+      <div class="pw-text">
+        <div class="pw-inst">PW Institute of Innovation</div>
+        <div class="pw-city">Pune</div>
+      </div>
+      <img src="pw_logo.jpg" alt="PW Institute of Innovation Logo" class="pw-img" />
+    </div>
+    
+        <div class="kicker">Working Software • 25% Weight</div>
+        <h1 class="slide-title">Lightweight, Low-Bandwidth Full-Stack Architecture</h1>
+        <div class="divider"></div>
+        
+  <div class="content">
+    <div class="grid-3" style="flex:1;">
+      <div class="card">
+        <h3 class="terra">1. Frontend (Web App)</h3>
+        <div style="font-size:12.5pt; font-weight:700; margin-bottom:10px;">HTML5 + CSS3 + Vanilla JS</div>
+        <ul class="b-list">
+          <li>&bull;&nbsp; Fast on weak hostel Wi-Fi (tiny bundle, zero heavy bloat)</li>
+          <li>&bull;&nbsp; Mood check-in modal, 6 clean views, Quick Hide toggle</li>
+          <li>&bull;&nbsp; Accessible, calm color contrast</li>
+        </ul>
+      </div>
+      <div class="card-linen" style="border-color:#C46243;">
+        <h3>2. Python Backend &amp; AI</h3>
+        <div class="terra" style="font-size:12.5pt; font-weight:700; margin-bottom:10px;">Python 3 REST API</div>
+        <ul class="b-list" style="color:#2C1E16;">
+          <li>&bull;&nbsp; Mood-to-Action recommender</li>
+          <li>&bull;&nbsp; AI Kindness Shield (anti-bullying)</li>
+          <li>&bull;&nbsp; Distress-keyword helpline nudge</li>
+          <li>&bull;&nbsp; Gemini AI reflection + offline fallback</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="terra-dark">3. Privacy-Separated DB</h3>
+        <div style="font-size:12.5pt; font-weight:700; margin-bottom:10px;">SQLite Persistence</div>
+        <ul class="b-list">
+          <li>&bull;&nbsp; Campus posts, buddies &amp; bookings persist cleanly</li>
+          <li><strong style="color:#2C1E16;">&bull;&nbsp; Anonymous table stores ZERO user ID, name, or email</strong></li>
+          <li>&bull;&nbsp; 1-click JSON export &amp; wipe</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card" style="background:#2C1E16; border-color:#2C1E16; color:#FBF8F3; margin-top:0.20in; padding:0.16in 0.22in;">
+      <strong style="font-size:12pt;">End-to-End Working Prototype Ready to Demo Live: Real database, real moderation blocking, real anonymous posting, live mood recommendations, and counsellor booking.</strong>
+    </div>
+  </div>
+  
+        <div class="ftr">
+          <span>THE QUIET COLLECTIVE &bull; MindSpace — Your Quiet Corner on Campus. &bull; NERDS ROOM PS 05</span>
+          <strong>8 / 10</strong>
+        </div>
+        
+</section>
+
+<!-- SLIDE 9 -->
+<section class="slide">
+  
+        <div class="topbar"></div>
+        
+    <div class="pw-badge">
+      <div class="pw-text">
+        <div class="pw-inst">PW Institute of Innovation</div>
+        <div class="pw-city">Pune</div>
+      </div>
+      <img src="pw_logo.jpg" alt="PW Institute of Innovation Logo" class="pw-img" />
+    </div>
+    
+        <div class="kicker">Impact &amp; Feasibility • 30% Combined Weight</div>
+        <h1 class="slide-title">Sustainable Campus SaaS Model &amp; Real-World Outcome Metrics</h1>
+        <div class="divider"></div>
+        
+  <div class="content">
+    <div class="grid-2" style="flex:1;">
+      <div class="card">
+        <h3 class="terra">Campus-First Sustainability (B2B SaaS)</h3>
+        <div style="font-size:13.5pt; font-weight:700; margin-bottom:8px;">100% Free for Students Forever</div>
+        <p class="soft" style="font-size:11.5pt; margin-bottom:8px;">Colleges &amp; Universities subscribe for:</p>
+        <ul class="b-list" style="color:#2C1E16;">
+          <li>&bull;&nbsp; Private verified campus space &amp; student club hubs</li>
+          <li>&bull;&nbsp; Moderation &amp; campus counsellor scheduling tools</li>
+          <li><strong class="terra-dark">&bull;&nbsp; Anonymized Campus Wellness Insights:</strong><br/><span class="soft" style="font-size:11pt;">e.g., &lsquo;Week before mid-sems: high 1st-year academic stress&rsquo; &rarr; college schedules peer doubt-clearing &amp; wellness breaks.</span></li>
+        </ul>
+      </div>
+      <div class="card-linen" style="border-color:#C46243;">
+        <h3>How We Measure Real Impact</h3>
+        <div class="terra-dark" style="font-size:13.5pt; font-weight:700; margin-bottom:8px;">Outcomes—NOT screen time or downloads</div>
+        <ul class="b-list" style="color:#2C1E16;">
+          <li>&bull;&nbsp; Repeat voluntary participation across ordinary weeks</li>
+          <li>&bull;&nbsp; Supportive peer connections &amp; Micro-Buddies formed</li>
+          <li>&bull;&nbsp; Counsellor &amp; helpline help-seeking pathways accessed</li>
+          <li>&bull;&nbsp; Student-reported sense of campus belonging</li>
+          <li><strong class="terra-dark">Rollout: Start with 1st-year pilot &rarr; expand across all college departments &rarr; multi-campus SaaS.</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  
+        <div class="ftr">
+          <span>THE QUIET COLLECTIVE &bull; MindSpace — Your Quiet Corner on Campus. &bull; NERDS ROOM PS 05</span>
+          <strong>9 / 10</strong>
+        </div>
+        
+</section>
+
+<!-- SLIDE 10 -->
+<section class="slide" style="padding:0.34in 0.60in 0.25in 0.60in;">
+  <div class="topbar"></div>
+  
+    <div class="pw-badge">
+      <div class="pw-text">
+        <div class="pw-inst">PW Institute of Innovation</div>
+        <div class="pw-city">Pune</div>
+      </div>
+      <img src="pw_logo.jpg" alt="PW Institute of Innovation Logo" class="pw-img" />
+    </div>
+    
+  <div style="position:absolute; left:0; right:0; bottom:0; height:0.12in; background:#C46243;"></div>
+  <div style="flex:1; display:flex; align-items:center; justify-content:center; padding-top:0.45in;">
+    <div style="width:11.0in; background:#FFFFFF; border:1px solid #E2D6C8; border-top:6px solid #C46243; border-radius:18px; padding:0.34in 0.55in; text-align:center; display:flex; flex-direction:column; align-items:center;">
+      <div style="background:#F7EAE4; border:1px solid #DFB8A9; border-radius:999px; padding:0.05in 0.20in; font-size:10pt; font-weight:700; letter-spacing:0.10em; color:#9E482D; margin-bottom:0.16in;">THE QUIET COLLECTIVE</div>
+      <div style="font-family:Georgia, serif; font-size:46pt; font-weight:700; color:#2C1E16; line-height:1.05; margin-bottom:0.08in;">MindSpace</div>
+      <div style="font-family:Georgia, serif; font-size:20pt; font-weight:700; color:#C46243; margin-bottom:0.24in;">Your Quiet Corner on Campus.</div>
+      <div style="width:9.2in; background:#F4EDE3; border:1px solid #DFB8A9; border-radius:14px; padding:0.24in 0.36in; font-family:Georgia, serif; font-size:18.5pt; line-height:1.4; color:#2C1E16; margin-bottom:0.22in;">
+        &ldquo;Every student deserves a place to belong, a space to express, and support when they need it.&rdquo;
+      </div>
+      <div style="display:flex; gap:0.22in; margin-bottom:0.24in;">
+        <span style="background:#F7EAE4; border:1px solid #DFB8A9; border-radius:999px; padding:0.06in 0.22in; font-size:10.5pt; font-weight:700; color:#9E482D;">Place to Belong</span>
+        <span style="background:#F7EAE4; border:1px solid #DFB8A9; border-radius:999px; padding:0.06in 0.22in; font-size:10.5pt; font-weight:700; color:#9E482D;">Space to Express</span>
+        <span style="background:#F7EAE4; border:1px solid #DFB8A9; border-radius:999px; padding:0.06in 0.22in; font-size:10.5pt; font-weight:700; color:#9E482D;">Support Without Pressure</span>
+      </div>
+      <div style="width:4.8in; height:1px; background:#E2D6C8; margin-bottom:0.14in;"></div>
+      <div style="font-size:13.5pt; font-weight:700; color:#2C1E16; margin-bottom:3px;">Presented by: Abhijeet Raj</div>
+      <div style="font-size:11.5pt; color:#5D4A3E;">PW Institute of Innovation, Pune</div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
